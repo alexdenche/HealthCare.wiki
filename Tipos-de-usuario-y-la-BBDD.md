@@ -1,5 +1,5 @@
 # Tipos de usuario
-En la aplicación HealthCare podemos encontrar los siguientes tipos de usuarios: Paciente, Administrativo, Facultativo, Personal de Laboratorio (llamado internamente laboratorio), Gerente y Admin. Algunos de ellos comparte funcionalidades, aunque no por compartirlas quiere decir que se deban usar indistintamente.
+En la aplicación HealthCare podemos encontrar los siguientes tipos de usuarios: Paciente, Administrativo, Facultativo, Personal de Laboratorio (llamado internamente laboratorio), Gerente y Admin. Algunos de ellos comparten funcionalidades, aunque no por compartirlas quiere decir que se deban usar indistintamente.
 
 Para entender el funcionamiento de los distintos usuarios, debemos entender el funcionamiento de la base de datos. Cuando creamos un **Usuario**, estamos creando un perfil sin permisos ni acciones. Sin embargo, cuando creamos cualquier otro tipo (admin, paciente...) estamos dando acceso a ese usuario a las funciones que realizan un admin, un paciente...
 
@@ -23,3 +23,13 @@ La BBDD a día de hoy (13/05/2020) tiene la siguiente estructura (abrir en pesta
 * Citas: Como su nombre indica, las citas que un paciente tiene con un **Facultativo**. Los estados hacen referencia a Pendiente, No Asiste y Asiste, respectivamente.
 * Analíticas: Aquí se guardan las analíticas que un **Facultativo** solicita, las cuales un miembro de **laboratorio** podrá actualizar.
 * Episodios: Entendemos por episodio una enfermedad o caso que investigar sobre un **Paciente**. Podría decirse que es meramente organizativo.
+
+# Funcionalidades de cada usuario
+Al principio de este apartado dije que algunos usuarios comparten funcionalidades, aunque no por compartirlas quiere decir que se deban usar indistintamente. Pues bien, ahora verás el por qué. Las funcionalidades que estén escritas en cursiva significa que no ha sido creada especificamente para ese usuario, aunque la pueda usar igualmente.
+
+* Admin: Crear Usuario, Crear Centro, *Crear Paciente*, *Crear Facultativo*, *Datos Usuario*, Administrar Centro.
+* Gerente: Crear Usuario, *Nuevo Paciente*, *Nuevo Facultativo*, Gestionar Administrativos, Traslados.
+* Administrativo: Crear Usuario, Administrar Usuario, Nuevo Facultativo, Nuevo Técnico de Laboratorio, Nuevo Paciente, Nueva Cita, Ver Citas.
+* Facultativo: Episodios, Nuevo Tratamiento, Ver Tratamientos, Citas (de hoy), Derivación, Nuevo Informe, Historial Informes, Nueva Analítica, Historial Analítica.
+* Paciente: Citas, Tratamientos, Informes
+* Personal de Laboratorio:| En construcción |
