@@ -25,7 +25,7 @@ La BBDD a día de hoy (13/05/2020) tiene la siguiente estructura (abrir en pesta
 * Episodios: Entendemos por episodio una enfermedad o caso que investigar sobre un **Paciente**. Podría decirse que es meramente organizativo.
 
 # Funcionalidades de cada usuario
-Al principio de este apartado dije que algunos usuarios comparten funcionalidades, aunque no por compartirlas quiere decir que se deban usar indistintamente. Pues bien, ahora verás el por qué. Las funcionalidades que estén escritas en cursiva significa que no ha sido creada especificamente para ese usuario, aunque la pueda usar igualmente.
+Al principio de este apartado dije que algunos usuarios comparten funcionalidades, aunque no por compartirlas quiere decir que se deban usar indistintamente. Pues bien, ahora verás el por qué. Las funcionalidades que estén escritas en cursiva significan que no han sido creadas específicamente para ese usuario, aunque la pueda usar igualmente.
 
 * Admin: Crear Usuario, Crear Centro, *Crear Paciente*, *Crear Facultativo*, *Datos Usuario*, Administrar Centro.
 * Gerente: Crear Usuario, *Nuevo Paciente*, *Nuevo Facultativo*, Gestionar Administrativos, Traslados.
