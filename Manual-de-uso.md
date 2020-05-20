@@ -1,13 +1,3 @@
-<style>
-  @import url('https://fonts.googleapis.com/css?family=Rubik&display=swap'); 
-
-   * {
-
-      font-family: 'Rubik';
-
-   }
-</style>
-
 # Índice
 
 **Nota aclaratoria: Las capturas de pantalla pueden variar entre versiones. Esto no significa que la información esté desactualizada*
