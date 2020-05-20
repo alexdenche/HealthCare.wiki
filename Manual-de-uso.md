@@ -4,13 +4,13 @@
 
 1. **Permisos y uso básico**
 
-   1.1. [Crear un usuario](#crear-un-usuario)
-   1.2. [Crear un centro](#crear-un-centro)
-   1.3. [Permisos de gerente (crear centro)](#crear-un-centro)
-   1.4. [Permisos de administrativo](#permisos-de-administrativo)
-   1.5. [Permisos de facultativo](#permisos-de-facultativo)
-   1.6. [Permisos de paciente](#permisos-de-paciente)
-   1.7. [Permisos de personal de laboratorio](#permisos-de-personal-de-laboratorio)
+   1.1. [Crear un usuario](#crear-un-usuario)<br>
+   1.2. [Crear un centro](#crear-un-centro)<br>
+   1.3. [Permisos de gerente (crear centro)](#crear-un-centro)<br>
+   1.4. [Permisos de administrativo](#permisos-de-administrativo)<br>
+   1.5. [Permisos de facultativo](#permisos-de-facultativo)<br>
+   1.6. [Permisos de paciente](#permisos-de-paciente)<br>
+   1.7. [Permisos de personal de laboratorio](#permisos-de-personal-de-laboratorio)<br>
 
 # Crear un usuario
 
