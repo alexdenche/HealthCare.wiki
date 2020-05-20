@@ -2,8 +2,7 @@
 
 **Nota aclaratoria: Las capturas de pantalla pueden variar entre versiones. Esto no significa que la información esté desactualizada*
 
-1. **Permisos y uso básico**
-
+1. **Permisos**
    1.1. [Crear un usuario](#crear-un-usuario)<br>
    1.2. [Crear un centro](#crear-un-centro)<br>
    1.3. [Permisos de gerente (crear centro)](#crear-un-centro)<br>
@@ -41,11 +40,9 @@ A diferencia de los usuarios, un centro solo puede ser creado por un usuario adm
 El permiso de administrativo se puede asignar desde los siguientes perfiles: [Gerente](#crear-un-centro).
 * Para aplicar permisos de administrativo a un usuario, debes dirigirte al apartado `Gestionar administrativos` <sup>1</sup>.
 * Tras ello, en el cuadro de búsqueda <sup>2</sup> debes introducir parte del nombre o CIU del usuario al que le quieras aplicar los permisos. Saldrá una ventana emergente, y si aceptas, el usuario tendrá los permisos correspondientes.
-
 ![Permisos de administrativo](https://imgur.com/mJvZCat.png)
 
 * Una vez hayas añadido al administrativo, aparecerá en la lista.
-
 ![Administrativo](https://imgur.com/kUHsAZR.png)
 
 
@@ -67,4 +64,5 @@ El permiso de paciente se puede asignar desde los siguientes perfiles: Administr
 
 * Al seleccionarlo, te apartecerá el formulario <sup>2</sup> en el cual debes rellenar con los datos solicitados.
 
+* Una vez rellenes los datos correctamente, se registrará al usuario como paciente. Su médico y enfermero de referencia serán los que hayas indicado en el formulario.
 ![Permiso de paciente](https://imgur.com/6xSVoDj.png)
