@@ -25,11 +25,5 @@ La BBDD a día de hoy (13/05/2020) tiene la siguiente estructura (abrir en pesta
 * Episodios: Entendemos por episodio una enfermedad o caso que investigar sobre un **Paciente**. Podría decirse que es meramente organizativo.
 
 # Funcionalidades de cada usuario
-Al principio de este apartado dije que algunos usuarios comparten funcionalidades, aunque no por compartirlas quiere decir que se deban usar indistintamente. Pues bien, ahora verás el por qué. Las funcionalidades que estén escritas en cursiva significan que no han sido creadas específicamente para ese usuario, aunque la pueda usar igualmente.
 
-* Admin: Crear Usuario, Crear Centro, *Crear Paciente*, *Crear Facultativo*, *Datos Usuario*, Administrar Centro.
-* Gerente: Crear Usuario, *Nuevo Paciente*, *Nuevo Facultativo*, Gestionar Administrativos, Traslados.
-* Administrativo: Crear Usuario, Administrar Usuario, Nuevo Facultativo, Nuevo Técnico de Laboratorio, Nuevo Paciente, Nueva Cita, Ver Citas.
-* Facultativo: Episodios, Nuevo Tratamiento, Ver Tratamientos, Citas (de hoy), Derivación, Nuevo Informe, Historial Informes, Nueva Analítica, Historial Analítica.
-* Paciente: Citas, Tratamientos, Informes
-* Personal de Laboratorio:| En construcción |
+Puedes consultar las funcionalidades de cada usuario en [esta página](https://github.com/Daext3r/HealthCare/wiki/Manual-de-uso).
