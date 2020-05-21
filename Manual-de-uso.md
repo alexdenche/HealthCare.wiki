@@ -2,7 +2,7 @@
 
 **Nota aclaratoria: El diseño de la aplicación en las capturas de pantalla puede variar entre versiones. Esto no significa que la información esté desactualizada*
 
-1. **Permisos**
+1. **Permisos**<br>
    1.1. [Crear un usuario](#crear-un-usuario)<br>
    1.2. [Crear un centro](#crear-un-centro)<br>
    1.3. [Permisos de gerente (crear centro)](#crear-un-centro)<br>
@@ -11,25 +11,25 @@
    1.6. [Permisos de paciente](#permisos-de-paciente)<br>
    1.7. [Permisos de personal de laboratorio](#permisos-de-personal-de-laboratorio)<br><br>
 
-2. **Citas**
+2. **Citas**<br>
    2.1 [Solictar una cita (para otro usuario)](#solicitar-una-cita-para-otro-usuario)<br>
    2.2 [Administrar citas (paciente)](#administrar-citas)<br><br>
 
-3. **Tratamientos**
+3. **Tratamientos**<br>
    3.1 [Consultar tratamientos activos (paciente)](#consultar-tratamientos-activos)<br>
    3.2 [Consultar y modificar tratamientos](#consultar-y-modificar-tratamientos)<br><br>
 
-4. **Informes**
+4. **Informes**<br>
    4.1 [Consultar informes (paciente)]()<br>
    4.2 [Consultar informes (facultativo)]()<br>
    4.3 [Crear informe]()<br><br>
 
 5. **Analíticas**
 
-6. **Paneles de administración; gerente y administrativo**
+6. **Paneles de administración; gerente y administrativo**<br>
    6.1 [Modificar datos de un usuario]()<br><br>
 
-7. **Varios**
+7. **Varios**<br>
    7.1 [Lista de pacientes (facultativo)]()<br>
    7.2 [Notificaciones]()<br>
    7.3 [Modificar datos de mi perfil]()
