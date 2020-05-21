@@ -144,7 +144,7 @@ Este apartado se aplica a los siguientes usuarios: [Paciente](#permisos-de-pacie
 
 
 ![Tratamientos](https://imgur.com/AedfniJ.png)
-<img src="https://imgur.com/jkYebOn.png" style="width: 50%; display: block; margin: auto">
+![Info tratamiento](https://imgur.com/jkYebOn.png)
 
 
 ### Consultar y modificar tratamientos
