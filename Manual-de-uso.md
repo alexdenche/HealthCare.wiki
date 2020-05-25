@@ -1,6 +1,6 @@
 ## Índice
 
-**Nota aclaratoria: El diseño de la aplicación en las capturas de pantalla puede variar entre versiones. Esto no significa que la información esté desactualizada*
+**Nota aclaratoria: El diseño de la aplicación en las capturas de pantalla puede variar entre perfiles. Esto no significa que la información esté desactualizada, solo debes buscar la opción correspondiente*
 
 1. **Permisos**<br>
    1.1. [Crear un usuario](#crear-un-usuario)<br>
@@ -81,8 +81,7 @@ El permiso de facultativo se puede asignar desde los siguientes perfiles: Admini
 ![Permiso de facultativo](https://imgur.com/WX4Kdnz.png)
 
 ### Permisos de paciente
-
-El permiso de paciente se puede asignar desde los siguientes perfiles: Administrador, [Gerente](#crear-un-centro) y [Administrativo](#permisos-de-administrativo).
+Este apartado se aplica a los siguientes usuarios: Administrador, [Gerente](#crear-un-centro) y [Administrativo](#permisos-de-administrativo).
 
 * Para aplicar estos permisos, debes dirigirte al apartado `Nuevo paciente` <sup>1</sup>. Al acceder a este apartado te saldrá un buscador donde debes introducir una parte del CIU o del nombre.
 
@@ -92,13 +91,20 @@ El permiso de paciente se puede asignar desde los siguientes perfiles: Administr
 ![Permiso de paciente](https://imgur.com/6xSVoDj.png)
 
 ### Permiso de personal de laboratorio
+Este apartado se aplica a los siguientes usuarios: [Administrativo](#permisos-de-administrativo), [Gerente](#crear-un-centro)
+   * Lo primero que debes hacer es dirigirte al apartado de `Nuevo Personal de Laboratorio` <sup>1</sup>.
 
-| En construccion | 
+   * Una vez aquí, deberás buscar el usuario y el centro al que lo quieres asignar en el formulario <sup>2</sup>.
 
+   * Cuando estén los datos completos, pulsa el botón de `Registrar` <sup>3</sup>
+
+![Permiso de personal de laboratorio](https://imgur.com/dj7t4E5.png)
+<div style="padding: .75rem 1.25rem;border: 1px solid transparent;border-radius: .25rem;margin-bottom: 1em;color: #856404;background-color: #fff3cd;border-color: #ffeeba;
+">En futuras versiones puede no ser necesario indicar el centro.</div>
 ## Citas
 ### Solicitar una cita para otro usuario
 
-Este apartado se aplica a los siguientes usuarios: [Facultativo](#permisos-de-facultativo) y [Administrativo](#permisos-de-administrativo).
+Este apartado se aplica a los siguientes usuarios: Administrador, [Gerente](#crear-un-centro) y [Administrativo](#permisos-de-administrativo).
 
 Aunque ambos tienen acceso al mismo panel, está pensado que el Administrativo solicite cita únicamente al médico y enfermero de referencia, aunque puede hacerlo a cualquier otro si así lo cree conveniente.
 
