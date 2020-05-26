@@ -19,7 +19,8 @@
 
 3. **Tratamientos**<br>
    3.1 [Consultar tratamientos activos (paciente)](#consultar-tratamientos-activos)<br>
-   3.2 [Consultar y modificar tratamientos](#consultar-y-modificar-tratamientos)<br><br>
+   3.2 [Consultar y modificar tratamientos](#consultar-y-modificar-tratamientos)<br>
+   3.3 [Enfermedades](#enfermedades)<br><br>
 
 4. **Informes**<br>
    4.1 [Consultar informes (paciente)](#consultar-informes-desde-paciente)<br>
@@ -201,6 +202,16 @@ Este apartado se aplica a los siguientes usuarios: [Facultativo](#permisos-de-fa
 
    ![Eliminar tratamiento](https://imgur.com/r9hYpAL.png)
 
+### Enfermedades
+   Como soporte al punto anterior, existe un apartado de Enfermedades donde se puede escribir las enfermedades conocidas de un paciente. Es recomendable echarle un ojo antes de recetar ninguna medicación.
+
+   * Dirígete al apartado de `Enfermedades` en el menú lateral.
+
+   * Pulsa en el botón de `Añadir enfermedad`para agregar una enfermedad conocida a la lista.
+   
+   * Para quitar una enfermedad basta con pulsar el botón rojo con la papelera.
+
+   ![Enfermedaes](https://imgur.com/4um2TIN.png)
 ## Informes
 ### Consultar informes desde paciente
 Este apartado se aplica a los siguientes usuarios: [Paciente](#permisos-de-paciente)
@@ -277,6 +288,6 @@ Las notificaciones son una parte importante de la aplicación, ya que permiten a
 
    * Si hay notificaciones, se abrirá un menú desplegable en el cual podemos seleccionar una notificación para verla en detalle
 
-   ![](https://imgur.com/pzPaRfH.png)
-En el momento de leer una notificación se borra, ya que el tipo de notificaciones que salen en la aplicación, no necesitan de un historial, como lo puede necesitar una red social.
-
+   ![](https://imgur.com/pzPaRfH.png)<br>
+   <div style="padding: .75rem 1.25rem;border: 1px solid transparent;border-radius: .25rem;margin-bottom: 1em;color: #856404;background-color: #fff3cd;border-color: #ffeeba;">
+En el momento de leer una notificación se borra, ya que el tipo de notificaciones que salen en la aplicación, no necesitan de un historial, como lo puede necesitar una red social.</div>
