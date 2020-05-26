@@ -2,37 +2,36 @@
 
 **Nota aclaratoria: El diseño de la aplicación en las capturas de pantalla puede variar entre perfiles. Esto no significa que la información esté desactualizada, solo debes buscar la opción correspondiente*
 
-1. **Permisos**<br>
+1. **Usuarios**<br>
    1.1. [Crear un usuario](#crear-un-usuario)<br>
    1.2. [Crear un centro](#crear-un-centro)<br>
    1.3. [Permisos de gerente (crear centro)](#crear-un-centro)<br>
    1.4. [Permisos de administrativo](#permisos-de-administrativo)<br>
    1.5. [Permisos de facultativo](#permisos-de-facultativo)<br>
    1.6. [Permisos de paciente](#permisos-de-paciente)<br>
-   1.7. [Permisos de personal de laboratorio](#permisos-de-personal-de-laboratorio)<br><br>
+   1.7. [Permisos de personal de laboratorio](#permisos-de-personal-de-laboratorio)<br>
+   1.8 [Modificar datos de un usuario](#modificar-datos-de-un-usuario)<br><br>
 
 2. **Citas**<br>
    2.1 [Solictar una cita (para otro usuario)](#solicitar-una-cita-para-otro-usuario)<br>
-   2.2 [Administrar citas (paciente)](#administrar-citas)<br><br>
+   2.2 [Administrar citas (paciente)](#administrar-citas)<br>
+   2.3 [Atender citas (facultativo)](#atender-citas)<br><br>
 
 3. **Tratamientos**<br>
    3.1 [Consultar tratamientos activos (paciente)](#consultar-tratamientos-activos)<br>
    3.2 [Consultar y modificar tratamientos](#consultar-y-modificar-tratamientos)<br><br>
 
 4. **Informes**<br>
-   4.1 [Consultar informes (paciente)]()<br>
-   4.2 [Consultar informes (facultativo)]()<br>
-   4.3 [Crear informe]()<br><br>
+   4.1 [Consultar informes (paciente)](#consultar-informes-desde-paciente)<br>
+   4.2 [Consultar informes (facultativo)](#consultar-informes-desde-facultativo)<br>
+   4.3 [Crear informe](#crear-informe)<br><br>
 
 5. **Analíticas**
 
-6. **Paneles de administración; gerente y administrativo**<br>
-   6.1 [Modificar datos de un usuario]()<br><br>
-
-7. **Varios**<br>
-   7.1 [Lista de pacientes (facultativo)]()<br>
-   7.2 [Notificaciones]()<br>
-   7.3 [Modificar datos de mi perfil]()
+6. **Varios**<br>
+   6.1 [Lista de pacientes (facultativo)](#lista-de-pacientes)<br>
+   6.2 [Notificaciones](#notificaciones)<br>
+   6.3 [Modificar datos de mi perfil]()
 
 ## Permisos
 ### Crear un usuario
@@ -90,7 +89,7 @@ Este apartado se aplica a los siguientes usuarios: Administrador, [Gerente](#cre
 * Una vez rellenes los datos correctamente, se registrará al usuario como paciente. Su médico y enfermero de referencia serán los que hayas indicado en el formulario.
 ![Permiso de paciente](https://imgur.com/6xSVoDj.png)
 
-### Permiso de personal de laboratorio
+### Permisos de personal de laboratorio
 Este apartado se aplica a los siguientes usuarios: [Administrativo](#permisos-de-administrativo), [Gerente](#crear-un-centro)
    * Lo primero que debes hacer es dirigirte al apartado de `Nuevo Personal de Laboratorio` <sup>1</sup>.
 
@@ -98,9 +97,22 @@ Este apartado se aplica a los siguientes usuarios: [Administrativo](#permisos-de
 
    * Cuando estén los datos completos, pulsa el botón de `Registrar` <sup>3</sup>
 
-![Permiso de personal de laboratorio](https://imgur.com/dj7t4E5.png)
+![Permiso de personal de laboratorio](https://imgur.com/DWDk2lX.png)
 <div style="padding: .75rem 1.25rem;border: 1px solid transparent;border-radius: .25rem;margin-bottom: 1em;color: #856404;background-color: #fff3cd;border-color: #ffeeba;
-">En futuras versiones puede no ser necesario indicar el centro.</div>
+">En futuras versiones es posible que no sea necesario indicar el centro.</div>
+
+### Modificar datos de un usuario
+Este apartado se aplica a los siguientes usuarios: Administrador y [Administrativo](#permisos-de-administrativo).
+
+   * Para modificar los datos de un usuario primero debes dirigirte al apartado `Admin. usuario` del menú lateral. <sup>1</sup>
+
+   * Tras ello nos aparecerá un buscador donde tenemos que ingresar el nombre o CIU del usuario a modificar.
+
+   * Si se encuentra el usuario, nos saldrá el formulario <sup>2</sup> con los datos actuales. Tan solo tenemos que actualizarlos a los datos deseados y pulsar el botón verde de la parte inferior.
+
+![Modificar datos](https://imgur.com/12PhUJ8.png)
+
+
 ## Citas
 ### Solicitar una cita para otro usuario
 
@@ -137,6 +149,24 @@ Este apartado se aplica a los siguientes usuarios: [Paciente](#permisos-de-pacie
 
 <div style="padding: .75rem 1.25rem;border: 1px solid transparent;border-radius: .25rem;margin-bottom: 1em;color: #856404;background-color: #fff3cd;border-color: #ffeeba;">Los pacientes están limitados a solo poder solicitar cita para el médico y enfermero de referencia. Para obtener una cita con cualquier otro profesional, deberá hacerlo un administrativo o médico <i>(2.1)</i></div>
 
+### Atender citas
+Este apartado se aplica a los siguientes usuarios: [Facultativos](#permisos-de-facultativo).
+
+Los facultativos tienen un par de acciones muy sencillas para tratar las citas.
+
+   * Para acceder a estas acciones debes dirigirte al apartado `Citas` del menú lateral <sup>1</sup>.
+
+   * En este panel podrás ver todas las citas que tienes programadas para el día de hoy.
+
+   * Si atiendes una cita <sup>2</sup> esta pasará a estar en la lista de pacientes. Revisa el apartado 6.1 para más información.
+
+   * Además, con el menú desplegable <sup>3</sup> podrás ajustar el estado de la cita entre: Pendiente, Asistido o No Asistido
+
+   ![Anteder citas](https://imgur.com/8QwQSki.png)
+
+   <div style="padding: .75rem 1.25rem;border: 1px solid transparent;border-radius: .25rem;margin-bottom: 1em;color: #155724;background-color: #d4edda;border-color: #c3e6cb;">El estado de las citas es meramente informativo, por el momento no tiene ninguna utilidad real. En un futuro puede que se use para realizar estadísticas</div>
+
+
 ## Tratamientos
 ### Consultar tratamientos activos
 
@@ -172,9 +202,81 @@ Este apartado se aplica a los siguientes usuarios: [Facultativo](#permisos-de-fa
    ![Eliminar tratamiento](https://imgur.com/r9hYpAL.png)
 
 ## Informes
+### Consultar informes desde paciente
+Este apartado se aplica a los siguientes usuarios: [Paciente](#permisos-de-paciente)
+
+   * Para consultar los informes de un paciente, debes dirigirte al apartado `Informes` en el menú lateral
+   
+   * Puedes usar los filtros de búsqueda <sup>2</sup> para filtrar entre todos los informes de un paciente.
+
+   * Todos los informes que coincidan con los filtros, serán mostrados en la lista <sup>3</sup>
+
+![Consultar informes desde paciente](https://imgur.com/tdRsnK4.png)
+
+
+### Consultar informes desde facultativo
+Este apartado se aplica a los siguientes usuarios: [Facultativo](#permisos-de-facultativo). Además es necesario revisar el apartado 6.1 [Lista de pacientes](#lista-de-paciente)
+
+   * Para consultar los informes de un paciente, debes dirigirte al apartado `Hist. Informes` en el menú lateral
+   
+   * Después tendrás que seleccionar un paciente en la parte superior. Revisa el apartado 6.1 para más información.
+   
+   * Con el paciente seleccionado, puedes usar los filtros de búsqueda <sup>2</sup> para filtrar entre todos los informes de un paciente.
+
+   * Todos los informes que coincidan con los filtros, serán mostrados en la lista <sup>3</sup>
+
+![Consultar informes desde facultativo](https://imgur.com/NjxY9Do.png)
+
+
+### Crear informes
+Este apartado se aplica a los siguientes usuarios: [Facultativo](#permisos-de-facultativo). Además es necesario revisar el apartado 6.1 [Lista de pacientes](#lista-de-paciente)
+
+   * Primero, debes dirigirte al apartado de `Nuevo Informe` <sup>1</sup> en el menú lateral.
+
+   * Después tendrás que seleccionar un paciente en la parte superior. Revisa el apartado 6.1 para más información.
+
+   * A continuación, puedes seleccionar un episodio del paciente <sup>2</sup> (si se diera el caso) o seleccionar la opción `Ninguno`.
+
+   * También puedes marcar el informe como privado <sup>4</sup>. En caso de hacerlo, este informe solo podrá ser leído por facultativos, el paciente no tendrá acceso.
+
+   * Por último, solo te queda rellenar el contenido del informe <sup>5</sup> y guardarlo <sup>3</sup>
+
+![Crear informes](https://imgur.com/JVvIrG2.png)
+
+<div style="padding: .75rem 1.25rem;border: 1px solid transparent;border-radius: .25rem;margin-bottom: 1em;color: #856404;background-color: #fff3cd;border-color: #ffeeba;">Ten en cuenta que los informes no se pueden modificar.</div>
 
 ## Analíticas
 
-## Paneles de administración
-
 ## Varios
+
+### Lista de pacientes
+ Este apartado se aplica a los siguientes usuarios: [Facultativo](#permisos-de-facultativo).
+
+ La lista de pacientes es una herramienta que los facultativos tienen a su disposición con el fin de atender a varios pacientes de forma simultánea. Su uso es muy sencillo:
+
+   * En los apartados en los que se pueda usar esta herramienta, aparecerá en la barra superior algo parecido a esto:
+   
+   ![Imagen](https://imgur.com/N68FQUX.png)
+
+   * El usuario marcado en azul, es el que estamos atendiendo en este momento. Podemos cambiar de usuario simplemente haciendo clic en el usuario al que queremos cambiar.
+
+   * Para atender a un paciente tenemos dos vias; podemos o bien hacer clic en el `+` y aparecerá un cuadro de búsqueda en el que debemos introducir el nombre o el CIU. Otra opción es, desde el apartado `Citas`, hacer clic en el botón de `Atender`:
+   ![Atender desde cita](https://imgur.com/oUTclXA.png)
+
+   * Para quitar a un paciente de esta lista, solo tienes que hacer clic en la `X` correspondiente, y automáticamente se seleccionará otro usuario.
+
+### Notificaciones
+
+Este apartado se aplica a los siguientes usaurios: Todos.
+
+Las notificaciones son una parte importante de la aplicación, ya que permiten a los usuarios saber datos relacionados a su cuenta. Estos datos pueden ser una anulación de cita o una solicitud de análisis entre varios.
+
+   * Para leer las notificaciones debes dirigirte al menú superior y pasar el ratón por encima.
+
+   ![](https://imgur.com/2BowA7K.png)
+
+   * Si hay notificaciones, se abrirá un menú desplegable en el cual podemos seleccionar una notificación para verla en detalle
+
+   ![](https://imgur.com/pzPaRfH.png)
+En el momento de leer una notificación se borra, ya que el tipo de notificaciones que salen en la aplicación, no necesitan de un historial, como lo puede necesitar una red social.
+
