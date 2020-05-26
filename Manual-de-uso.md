@@ -32,7 +32,7 @@
 6. **Varios**<br>
    6.1 [Lista de pacientes (facultativo)](#lista-de-pacientes)<br>
    6.2 [Notificaciones](#notificaciones)<br>
-   6.3 [Modificar datos de mi perfil]()
+   6.3 [Modificar datos de mi perfil](#modificar-datos-de-mi-perfil)
 
 ## Permisos
 ### Crear un usuario
@@ -291,3 +291,16 @@ Las notificaciones son una parte importante de la aplicación, ya que permiten a
    ![](https://imgur.com/pzPaRfH.png)<br>
    <div style="padding: .75rem 1.25rem;border: 1px solid transparent;border-radius: .25rem;margin-bottom: 1em;color: #856404;background-color: #fff3cd;border-color: #ffeeba;">
 En el momento de leer una notificación se borra, ya que el tipo de notificaciones que salen en la aplicación, no necesitan de un historial, como lo puede necesitar una red social.</div>
+
+### Modificar datos de mi perfil
+Los datos que un usuario normal puede modificar sobre su perfil son unos pocos, debido a motivos obvios de seguridad. No tiene sentido que un simple usuario modifique su DNI, o su nombre.
+
+   * Para modificar los datos de tu perfil, debes dirigirte al apartado `Mi perfil` del menú superior
+
+   ![Mi perfil](https://imgur.com/yCf4fll.png)
+
+   * Haciendo clic en esa opción, se abrirá una ventana donde puedes escribir los nuevos datos
+
+   ![](https://imgur.com/cwjaRaH.png)
+
+   <div style="padding: .75rem 1.25rem;border: 1px solid transparent;border-radius: .25rem;margin-bottom: 1em;color: #155724;background-color: #d4edda;border-color: #c3e6cb;">Por el momento la única forma de cambiar la foto de perfil es desde este apartado.</div>
