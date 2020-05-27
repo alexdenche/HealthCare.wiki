@@ -25,9 +25,12 @@
 4. **Informes**<br>
    4.1 [Consultar informes (paciente)](#consultar-informes-desde-paciente)<br>
    4.2 [Consultar informes (facultativo)](#consultar-informes-desde-facultativo)<br>
-   4.3 [Crear informe](#crear-informe)<br><br>
+   4.3 [Crear informe](#crear-informes)<br><br>
 
 5. **Analíticas**
+   5.1 [Solicitar analíticas](#solicitar-analíticas)<br>
+   5.2 [Cumplimentar analíticas](#cumplimentar-analíticas)<br>
+   5.3 [Ver resultado de analíticas](#ver-resultado-de-analíticas)<br><br>
 
 6. **Varios**<br>
    6.1 [Lista de pacientes (facultativo)](#lista-de-pacientes)<br>
@@ -258,6 +261,49 @@ Este apartado se aplica a los siguientes usuarios: [Facultativo](#permisos-de-fa
 
 ## Analíticas
 
+### Solicitar analíticas
+ Este apartado se aplica a los siguientes usuarios: [Facultativo](#permisos-de-facultativo).
+ * Para solicitar una analítica debes dirigirte al apartado `Nueva Analítica` del menú lateral <sup>1</sup>.
+
+ * Después tendrás que seleccionar un paciente en la parte superior. Revisa el apartado 6.1 para más información.
+
+ * Tras ello, puedes expandir las categorías del menú de pruebas <sup>2</sup> y arrastrar las pruebas deseadas al cuadro de la derecha <sup>3</sup>.
+
+* Una vez hayas terminado, puedes enviar la analítica pulsando el botón <sup>4</sup>
+
+* Para terminar, te aparecerá un mensaje indicándote el número de analítica. Este numero deberá ser proporcionado a un personal de laboratorio para que acepte la solicitud de analítica
+
+![Solicitar analítica](https://imgur.com/p5P1p1K.png)
+### Cumplimentar analíticas
+ Este apartado se aplica a los siguientes usuarios: [Personal de laboratorio](#permisos-de-personal-de-laboratorio).
+
+* Primero, debes atender la analítica. Para ello deberás ingresar en el formulario <sup>2</sup> del apartado `Atender analíticas`<sup>1</sup> la ID de la analítica.
+
+![Atender analítica](https://imgur.com/BWk2VoU.png)
+
+
+* Tras ello la analítica aparecerá en la lista de analíticas atendidas <sup>2</sup> del apartado `Analíticas atendidas`<sup>1</sup>. Para rellenarla, debes pulsar el botón con el lápiz <sup>3</sup>. Si quieres terminarla y cerrarla, deberás pulsar el botón del candado <sup>4</sup>. Al hacerlo, te solicitará una confirmación de la acción y además podrás ingresar alguna observación que deseas que el personal pueda ver.
+ 
+ ![Lista de analiticas](https://imgur.com/JDcSaaQ.png)
+
+
+* Cuando le des al lapiz, te saldrán las pruebas solicitadas y un campo de texto donde puedes ingresar el valor deseado. Puedes guardar los cambios tantas veces como desees.
+
+ ![Rellenar analitica](https://imgur.com/W82eyfV.png)
+
+### Ver resultado de analíticas
+ Este apartado se aplica a los siguientes usuarios: [Facultativo](#permisos-de-facultativo).
+   * Primero, debes dirigirte al apartado `Hist. Analíticas` en el menú lateral <sup>1</sup>
+
+    * Después tendrás que seleccionar un paciente en la parte superior. Revisa el apartado 6.1 para más información.
+
+    * Tras ello, podrás ver las analíticas de ese paciente <sup>2</sup>.
+
+    * Podrás ver los resultados pinchando en el botón del ojo de la analítica deseada.
+
+![Resultados de analíticas](https://imgur.com/skexSCo.png)
+
+<div style="padding: .75rem 1.25rem;border: 1px solid transparent;border-radius: .25rem;margin-bottom: 1em;color: #856404;background-color: #fff3cd;border-color: #ffeeba;"> Las analíticas marcadas como <i>No terminada</i> indican que los resultados pueden no ser concluyentes, aunque es posible que el personal de laboratorio ya haya escrito algunos datos.</div>
 ## Varios
 
 ### Lista de pacientes
