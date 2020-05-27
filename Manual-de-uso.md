@@ -30,7 +30,8 @@
 5. **Analíticas**
    5.1 [Solicitar analíticas](#solicitar-analíticas)<br>
    5.2 [Cumplimentar analíticas](#cumplimentar-analíticas)<br>
-   5.3 [Ver resultado de analíticas](#ver-resultado-de-analíticas)<br><br>
+   5.3 [Ver resultado de analíticas](#ver-resultado-de-analíticas)<br>
+   5.4 [Ver historial de analíticas (perosnal de laboratorio)](#Ver-historial-de-analíticas-cumplimentadas)<br><br>
 
 6. **Varios**<br>
    6.1 [Lista de pacientes (facultativo)](#lista-de-pacientes)<br>
@@ -304,8 +305,17 @@ Este apartado se aplica a los siguientes usuarios: [Facultativo](#permisos-de-fa
 ![Resultados de analíticas](https://imgur.com/skexSCo.png)
 
 <div style="padding: .75rem 1.25rem;border: 1px solid transparent;border-radius: .25rem;margin-bottom: 1em;color: #856404;background-color: #fff3cd;border-color: #ffeeba;"> Las analíticas marcadas como <i>No terminada</i> indican que los resultados pueden no ser concluyentes, aunque es posible que el personal de laboratorio ya haya escrito algunos datos.</div>
-## Varios
 
+### Ver historial de analíticas cumplimentadas
+ Este apartado se aplica a los siguientes usuarios: [Personal de laboratorio](#permisos-de-personal-de-laboratorio).
+
+ * Los miembros de un laboratorio tienen la posibilidad de ver el historial de las analíticas que ellos han cumplimentado. Para ello deben dirijirse a la opción `Historial analíticas` en el menú lateral <sup>1</sup>.
+
+ * En el panel <sup>2</sup> aparecerán todas las analíticas cumplimentadas ordenadas por orden cronológico. Haciendo clic en el ojo podrán ver los detalles de las pruebas realizadas en esa analítica.
+ 
+![Historial](https://imgur.com/EKdqZMZ.png)
+
+## Varios
 ### Lista de pacientes
  Este apartado se aplica a los siguientes usuarios: [Facultativo](#permisos-de-facultativo).
 
